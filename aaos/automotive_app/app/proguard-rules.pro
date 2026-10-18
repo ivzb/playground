@@ -1,0 +1,2 @@
+-keep class com.oem.telematics.** { *; }
+-keep class com.oem.seatclimate.** { *; }

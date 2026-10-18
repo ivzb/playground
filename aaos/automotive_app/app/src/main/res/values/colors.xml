@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <color name="drive_eco_background_start">#FF06120E</color>
+    <color name="drive_eco_background_end">#FF0C2019</color>
+    <color name="drive_eco_surface">#FF0F1C17</color>
+    <color name="drive_eco_surface_elevated">#FF16271F</color>
+    <color name="drive_eco_accent">#FF2ECC8F</color>
+    <color name="drive_eco_on_accent">#FF03140D</color>
+    <color name="drive_eco_text_primary">#FFE4EBE8</color>
+    <color name="drive_eco_text_secondary">#FFA9B5B0</color>
+    <color name="drive_eco_gauge_track">#FF1C2E27</color>
+    <color name="drive_eco_divider">#FF22362E</color>
+
+    <color name="drive_normal_background_start">#FF0E1013</color>
+    <color name="drive_normal_background_end">#FF171A1F</color>
+    <color name="drive_normal_surface">#FF1A1D23</color>
+    <color name="drive_normal_surface_elevated">#FF23272E</color>
+    <color name="drive_normal_accent">#FF3D7BFF</color>
+    <color name="drive_normal_on_accent">#FF000A24</color>
+    <color name="drive_normal_text_primary">#FFF2F4F7</color>
+    <color name="drive_normal_text_secondary">#FFA9B1BD</color>
+    <color name="drive_normal_gauge_track">#FF2A2F37</color>
+    <color name="drive_normal_divider">#FF2E333B</color>
+
+    <color name="drive_sport_background_start">#FF09090A</color>
+    <color name="drive_sport_background_end">#FF17090C</color>
+    <color name="drive_sport_surface">#FF141012</color>
+    <color name="drive_sport_surface_elevated">#FF1F1518</color>
+    <color name="drive_sport_accent">#FFE8162F</color>
+    <color name="drive_sport_on_accent">#FFFFFFFF</color>
+    <color name="drive_sport_text_primary">#FFFFFFFF</color>
+    <color name="drive_sport_text_secondary">#FFCACACE</color>
+    <color name="drive_sport_gauge_track">#FF2B1C20</color>
+    <color name="drive_sport_divider">#FF302226</color>
+
+    <color name="drive_telltale_ok">#FF34C77B</color>
+    <color name="drive_telltale_critical">#FFFF453A</color>
+    <color name="drive_on_telltale">#FF140000</color>
+</resources>
