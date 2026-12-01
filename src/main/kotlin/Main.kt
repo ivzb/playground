@@ -1,9 +1,9 @@
-import advent_of_code._2025.Task09
+import advent_of_code._2026.Task01
 import kotlin.time.ExperimentalTime
 import kotlin.time.measureTimedValue
 
 fun main() {
-    val task = Task09
+    val task = Task01
 
     measure {
         task.partA()
