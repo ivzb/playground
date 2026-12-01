@@ -7,39 +7,19 @@ object Task01 : Task {
 
     private const val LIMIT = 3
 
-    override fun partA(): Int = parseInput()
-        .let {
-            val map = mutableMapOf<String, Int>()
+    private val byOccurrences = compareBy<Map.Entry<String, Int>> { (_, occurrences) -> occurrences }
 
-            it.forEach { id ->
-                val old = map.getOrDefault(id, 0)
-                map[id] = old + 1
-            }
+    override fun partA(): Int = calculate(byOccurrences.reversed())
 
-            map
-                .entries
-                .sortedByDescending { (_, occurrences) -> occurrences }
-                .take(LIMIT)
-                .map { (id) -> id.toInt() }
-                .fold(1) { acc, i -> acc * i }
-        }
+    override fun partB(): Int = calculate(byOccurrences)
 
-    override fun partB(): Int = parseInput()
-        .let {
-            val map = mutableMapOf<String, Int>()
-
-            it.forEach { id ->
-                val old = map.getOrDefault(id, 0)
-                map[id] = old + 1
-            }
-
-            map
-                .entries
-                .sortedBy { (_, occurrences) -> occurrences }
-                .take(LIMIT)
-                .map { (id) -> id.toInt() }
-                .fold(1) { acc, i -> acc * i }
-        }
+    private fun calculate(comparator: Comparator<Map.Entry<String, Int>>): Int = parseInput()
+        .groupingBy { it }
+        .eachCount()
+        .entries
+        .sortedWith(comparator)
+        .take(LIMIT)
+        .fold(1) { result, (id, _) -> result * id.toInt() }
 
     private fun parseInput() = readInput("_2026/01")
         .lines()
