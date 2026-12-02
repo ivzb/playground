@@ -10,6 +10,7 @@ class InputTest {
     fun run2026() {
         mapOf(
             advent_of_code._2026.Task01 to (64195560 to 294123312),
+            advent_of_code._2026.Task02 to (3457 to 5581),
         ).forEach { task, (expectedPartA, expectedPartB) ->
             assertEquals(expectedPartA, task.partA())
             assertEquals(expectedPartB, task.partB())
