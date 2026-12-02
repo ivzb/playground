@@ -11,7 +11,7 @@ class InputTest {
         mapOf(
             advent_of_code._2026.Task01 to (64195560 to 294123312),
             advent_of_code._2026.Task02 to (3457 to 5581),
-        ).forEach { task, (expectedPartA, expectedPartB) ->
+        ).forEach { task, [expectedPartA, expectedPartB] ->
             assertEquals(expectedPartA, task.partA())
             assertEquals(expectedPartB, task.partB())
         }
@@ -29,7 +29,7 @@ class InputTest {
             advent_of_code._2025.Task07 to (1553L to 15811946526915L),
             advent_of_code._2025.Task08 to (54600L to 107256172L),
             advent_of_code._2025.Task09 to (4725826296L to 0L),
-        ).forEach { task, (expectedPartA, expectedPartB) ->
+        ).forEach { task, [expectedPartA, expectedPartB] ->
             assertEquals(expectedPartA, task.partA())
             assertEquals(expectedPartB, task.partB())
         }
@@ -53,7 +53,7 @@ class InputTest {
             advent_of_code._2024.Task13 to (28059L to 102255878088512L),
             advent_of_code._2024.Task14 to (217328832 to 7412),
             advent_of_code._2024.Task15 to (1406392 to 1429013),
-        ).forEach { task, (expectedPartA, expectedPartB) ->
+        ).forEach { task, [expectedPartA, expectedPartB] ->
             assertEquals(expectedPartA, task.partA())
             assertEquals(expectedPartB, task.partB())
         }
@@ -75,7 +75,7 @@ class InputTest {
             advent_of_code._2023.Task10 to (6979 to -1),
             advent_of_code._2023.Task11 to (10231178L to 622120986954L),
             advent_of_code._2023.Task12 to (6871 to -1),
-        ).forEach { task, (expectedPartA, expectedPartB) ->
+        ).forEach { task, [expectedPartA, expectedPartB] ->
             assertEquals(expectedPartA, task.partA())
             assertEquals(expectedPartB, task.partB())
         }
@@ -114,7 +114,7 @@ class InputTest {
             advent_of_code._2022.Task23 to (3940 to 990),
             advent_of_code._2022.Task24 to (286 to 820),
             advent_of_code._2022.Task25 to ("2=01-0-2-0=-0==-1=01" to Unit),
-        ).forEach { task, (expectedPartA, expectedPartB) ->
+        ).forEach { task, [expectedPartA, expectedPartB] ->
             assertEquals(expectedPartA, task.partA())
             assertEquals(expectedPartB, task.partB())
         }
@@ -125,7 +125,7 @@ class InputTest {
         mapOf(
             advent_of_code._2021.Task01 to (1832 to 1858),
             advent_of_code._2022.Task02 to (2147104 to 2044620088),
-        ).forEach { task, (expectedPartA, expectedPartB) ->
+        ).forEach { task, [expectedPartA, expectedPartB] ->
             assertEquals(expectedPartA, task.partA())
             assertEquals(expectedPartB, task.partB())
         }
